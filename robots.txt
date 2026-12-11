@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://micbt-site.vercel.app/sitemap.xml
